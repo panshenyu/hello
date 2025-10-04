@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/16779/Documents/c project/build",
+  "command": "C:\\sdk\\mingw64\\bin\\gcc.exe -g -o CMakeFiles\\hello.dir\\main.c.obj -c \"C:\\Users\\16779\\Documents\\c project\\main.c\"",
+  "file": "C:/Users/16779/Documents/c project/main.c",
+  "output": "C:/Users/16779/Documents/c project/build/CMakeFiles/hello.dir/main.c.obj"
+}
+]

@@ -1,0 +1,3 @@
+C:/Users/16779/Documents/c project/out/build/GCC 15.2.0 x86_64-w64-mingw32/CMakeFiles/hello.dir
+C:/Users/16779/Documents/c project/out/build/GCC 15.2.0 x86_64-w64-mingw32/CMakeFiles/edit_cache.dir
+C:/Users/16779/Documents/c project/out/build/GCC 15.2.0 x86_64-w64-mingw32/CMakeFiles/rebuild_cache.dir
